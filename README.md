@@ -1,1 +1,1 @@
-# retrieval-augmentation-generation
+# Retrieval-Augmented-Generation
